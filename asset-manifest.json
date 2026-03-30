@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Github-Random-Repository-Searcher/static/css/main.8bf66316.css",
+    "main.js": "/Github-Random-Repository-Searcher/static/js/main.3b1aab5c.js",
+    "index.html": "/Github-Random-Repository-Searcher/index.html",
+    "main.8bf66316.css.map": "/Github-Random-Repository-Searcher/static/css/main.8bf66316.css.map",
+    "main.3b1aab5c.js.map": "/Github-Random-Repository-Searcher/static/js/main.3b1aab5c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8bf66316.css",
+    "static/js/main.3b1aab5c.js"
+  ]
+}
